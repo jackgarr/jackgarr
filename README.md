@@ -1,13 +1,10 @@
 # Hey, I'm Jackson Garrett!
 
-I'm a Computer Science degree candidate at the University of
-Michigan-Flint, graduating in December 2026.
+I recently completed my Computer Science studies at the University of Michigan-Flint.
 
-I'm interested in software engineering, backend development,
-database systems, and AI-powered applications.
+I'm interested in software engineering, backend development, database systems, and AI-powered applications.
 
 Currently seeking full-time software engineering opportunities.
-
 ## Technical Skills
 
 - **Languages:** Python, C++, C, Java, SQL, HTML, CSS
